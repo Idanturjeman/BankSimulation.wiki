@@ -24,4 +24,4 @@ increase the balance of all accounts by 'inter' percent
 * ### closeAll()
 close all accounts
 
-**All of this main functions used with** [the Auxiliary functions](https://github.com/Idanturjeman/ex_on_c_loops_and_arrays/wiki/Auxiliary-functions)
+**All of this main functions used with** [the Auxiliary functions](https://github.com/Idanturjeman/ex_on_c_loops_and_arrays/wiki/Auxiliary-functions).

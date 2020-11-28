@@ -1,4 +1,4 @@
-## Welcome to the ex_on_c_loops_and_arrays wiki!
+# Welcome to the ex_on_c_loops_and_arrays wiki!
 
 Now instead of doing that infront a bank teller, you can do it with your own computer!.
 
